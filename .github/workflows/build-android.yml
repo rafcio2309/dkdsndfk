@@ -3,6 +3,8 @@ name: Build FreeGen Android APK
 on:
   push:
     branches: [ freegen-android-app ]
+  pull_request:
+    branches: [ main ]
   workflow_dispatch:
 
 jobs:
